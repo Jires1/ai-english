@@ -1,0 +1,6 @@
+{
+  "name": "Parlo",
+  "description": "Assistant IA pour apprendre et pratiquer l'anglais en appel vidéo FaceTime en direct avec des tuteurs IA, corrections en temps réel et carnet de vocabulaire.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
